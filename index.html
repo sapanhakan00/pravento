@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pravento | Kişiye Özel Kıyafet Baskısı ve Kartvizit</title>
+<meta name="description" content="Pravento: kişiye özel kıyafet baskısı ve kartvizit. Siparişinizi oluşturun, telefon veya e-postayla size dönelim.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Örnek görseller (SVG). Gerçek fotoğraf eklemek için img/ klasörüne bakın -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="fold" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".06"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".08"/></linearGradient>
+    <symbol id="mShirt" viewBox="0 0 300 370">
+      <ellipse cx="150" cy="352" rx="62" ry="9" fill="#0E1A2B" opacity=".18"/>
+      <rect x="146" y="300" width="8" height="48" fill="#8A96A8"/>
+      <rect x="130" y="24" width="40" height="70" rx="18" fill="#D8C2AD"/>
+      <path d="M95 70 62 88 28 152l34 18 20-30v160h136V140l20 30 34-18-34-64-33-18c-10 22-30 30-55 30s-45-8-55-30Z" fill="#fff" stroke="#CBD3DE" stroke-width="2"/>
+      <path d="M95 70 62 88 28 152l34 18 20-30v160h136V140l20 30 34-18-34-64-33-18c-10 22-30 30-55 30s-45-8-55-30Z" fill="url(#fold)"/>
+      <path d="M118 74c8 16 20 22 32 22s24-6 32-22" fill="none" stroke="#CBD3DE" stroke-width="3"/>
+      <g style="mix-blend-mode:multiply">
+        <circle cx="132" cy="185" r="25" fill="#00A8DC"/><circle cx="168" cy="185" r="25" fill="#E6007E"/><circle cx="150" cy="212" r="25" fill="#FFD400"/>
+      </g>
+      <text x="150" y="262" text-anchor="middle" font-family="Bricolage Grotesque,Georgia,serif" font-weight="800" font-size="19" fill="#0E1A2B" letter-spacing="1.5">SENİN MARKAN</text>
+    </symbol>
+    <symbol id="mCard" viewBox="0 0 380 300">
+      <g transform="rotate(-9 190 150)">
+        <rect x="52" y="34" width="240" height="140" rx="8" fill="#0E1A2B"/>
+        <g style="mix-blend-mode:screen" opacity=".95"><circle cx="150" cy="104" r="22" fill="#00A8DC"/><circle cx="178" cy="104" r="22" fill="#E6007E"/><circle cx="164" cy="124" r="22" fill="#FFD400"/></g>
+      </g>
+      <g transform="rotate(6 200 180)">
+        <rect x="86" y="114" width="250" height="148" rx="8" fill="#fff"/>
+        <rect x="86" y="114" width="250" height="148" rx="8" fill="none" stroke="#D5DBE3"/>
+        <g style="mix-blend-mode:multiply"><circle cx="112" cy="142" r="9" fill="#00A8DC"/><circle cx="123" cy="142" r="9" fill="#E6007E"/><circle cx="117" cy="152" r="9" fill="#FFD400"/></g>
+        <text x="108" y="196" font-family="Bricolage Grotesque,Georgia,serif" font-weight="800" font-size="20" fill="#0E1A2B">Ad Soyad</text>
+        <text x="108" y="214" font-family="Instrument Sans,sans-serif" font-size="11.5" fill="#55627A">Kurucu ortak</text>
+        <text x="108" y="238" font-family="Instrument Sans,sans-serif" font-size="10.5" fill="#0E1A2B">0 (000) 000 00 00  •  info@markaniz.com</text>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="topbar">Kişiye özel baskı siparişinizi oluşturun, aynı gün içinde telefon veya e-postayla size dönelim. &nbsp;<a href="#siparis"><strong>Sipariş oluştur</strong></a></div>
+
+<header class="site">
+  <div class="wrap bar">
+    <a href="#top" class="logo"><span class="dots"><i></i><i></i><i></i></span>Pravento</a>
+    <button class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false">Menü</button>
+    <nav id="menu" aria-label="Ana menü">
+      <ul>
+        <li><a href="#kiyafet">Kıyafet baskısı</a>
+          <div class="mega"><a href="#siparis" data-cat="Kıyafet baskısı">Tişört</a><a href="#siparis" data-cat="Kıyafet baskısı">Sweatshirt</a><a href="#siparis" data-cat="Kıyafet baskısı">Polo ve iş kıyafeti</a><a href="#siparis" data-cat="Kıyafet baskısı">Şapka</a></div></li>
+        <li><a href="#kartvizit">Kartvizit</a>
+          <div class="mega"><a href="#siparis" data-cat="Kartvizit">Standart kartvizit</a><a href="#siparis" data-cat="Kartvizit">Kalın karton</a><a href="#siparis" data-cat="Kartvizit">Kabartma lak</a><a href="#siparis" data-cat="Kartvizit">Özel kesim</a></div></li>
+        <li><a href="#surec">Nasıl çalışır?</a></li>
+        <li><a href="#sss">SSS</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+    <a href="#siparis" class="btn small">Sipariş oluştur</a>
+  </div>
+</header>
+
+<!-- SLIDER -->
+<section class="hero" id="top" aria-roledescription="carousel" aria-label="Öne çıkanlar">
+  <div class="halftone" aria-hidden="true"></div>
+  <div class="slide on">
+    <div class="wrap two">
+      <div>
+        <h1>Tasarımınız <span class="reg" data-t="üzerinizde.">üzerinizde.</span></h1>
+        <p>Logonuz, ismimiz ya da kendi tasarımınız tişört, sweatshirt, polo ve iş kıyafetlerine kişiye özel basılır.</p>
+        <a href="#siparis" class="btn" data-cat="Kıyafet baskısı">Kıyafet baskısı sipariş et</a>
+      </div>
+      <div class="art mockart" aria-hidden="true"><svg class="mock"><use href="#mShirt"/></svg></div>
+    </div>
+  </div>
+  <div class="slide">
+    <div class="wrap two">
+      <div>
+        <h1>İlk izlenim <span class="reg" data-t="kartta başlar.">kartta başlar.</span></h1>
+        <p>Mat, parlak ya da kabartma lak kaplamalı, markanıza özel tasarlanmış profesyonel kartvizitler.</p>
+        <a href="#siparis" class="btn" data-cat="Kartvizit">Kartvizit sipariş et</a>
+      </div>
+      <div class="art mockart" aria-hidden="true"><svg class="mock"><use href="#mCard"/></svg></div>
+    </div>
+  </div>
+  <div class="dotsnav" id="dotsnav" role="tablist" aria-label="Slayt seçimi"></div>
+</section>
+
+<div class="trust"><div class="wrap">
+  <span><b>Kişiye özel</b> her sipariş size göre</span>
+  <span><b>Dosya kontrolü</b> baskı öncesi ücretsiz</span>
+  <span><b>Tasarım desteği</b> dosyanız yoksa biz hazırlarız</span>
+  <span><b>Türkiye geneli</b> kargo ve elden teslim</span>
+</div></div>
+
+<!-- KİŞİYE ÖZEL: KIYAFET -->
+<section id="kiyafet">
+  <div class="wrap">
+    <h2>Kişiye özel baskı, iki üründe uzmanlık.</h2>
+    <p class="lead">Her işi kendi tasarımınıza ve ihtiyacınıza göre hazırlıyoruz. Dosyanızı getirin ya da tasarımı birlikte yapalım.</p>
+
+    <div class="show">
+      <figure class="ph">
+        <svg class="mock" role="img" aria-label="Mankenin üzerinde örnek kıyafet baskısı"><use href="#mShirt"/></svg>
+        <img src="img/kiyafet-ornek.jpg" alt="Mankenin üzerinde örnek kıyafet baskısı" loading="lazy" onerror="this.remove()">
+        <figcaption>Örnek baskı</figcaption>
+      </figure>
+      <div class="txt">
+        <span class="tag">Kıyafet baskısı</span>
+        <h3>Markanız ve ekibiniz, üzerinizde.</h3>
+        <p>Tişört, sweatshirt, polo yaka, şapka ve iş kıyafetlerine logo, isim ya da özel tasarım baskısı. Bireysel ve ekip siparişleri için baskı alanını, renkleri ve bedenleri birlikte belirleriz.</p>
+        <ul>
+          <li>Logo, isim veya tamamen kişiye özel tasarım</li>
+          <li>Göğüs, sırt ve kol gibi baskı alanı seçenekleri</li>
+          <li>Beden dağılımına göre ekip siparişi</li>
+        </ul>
+        <a href="#siparis" class="btn" data-cat="Kıyafet baskısı">Kıyafet baskısı sipariş et</a>
+      </div>
+    </div>
+
+    <div class="show rev" id="kartvizit">
+      <figure class="ph">
+        <svg class="mock" role="img" aria-label="Örnek kartvizit baskısı"><use href="#mCard"/></svg>
+        <img src="img/kartvizit-ornek.jpg" alt="Örnek kartvizit baskısı" loading="lazy" onerror="this.remove()">
+        <figcaption>Örnek baskı</figcaption>
+      </figure>
+      <div class="txt">
+        <span class="tag">Kartvizit</span>
+        <h3>Markanızın en küçük ama en etkili temsilcisi.</h3>
+        <p>Kimliğinize uygun kâğıt, kaplama ve kesim seçeneklerini birlikte belirleyip kartvizitinizi sizin için hazırlıyoruz. Dosyanız hazırsa kontrol ederiz, yoksa tasarımını biz yaparız.</p>
+        <ul>
+          <li>Mat, parlak veya kabartma lak kaplama</li>
+          <li>Standart ve kalın karton seçenekleri</li>
+          <li>Özel kesim ve oval köşe</li>
+        </ul>
+        <a href="#siparis" class="btn" data-cat="Kartvizit">Kartvizit sipariş et</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SÜREÇ -->
+<section class="process" id="surec">
+  <div class="wrap">
+    <h2>Nasıl sipariş verilir?</h2>
+    <p class="lead">Üç adımda siparişiniz bize ulaşır. Fiyat ve termin bilgisini size biz iletiriz.</p>
+    <div class="steps" id="steps">
+      <div class="step"><div class="n">1</div><h3>Siparişi oluşturun</h3><p>Ürünü, adedi ve ölçüyü yazın. Dosyanız hazırsa belirtin, yoksa tasarım desteği isteyin.</p></div>
+      <div class="step"><div class="n">2</div><h3>Biz size dönelim</h3><p>Telefon veya e-postayla fiyatı, süreyi ve onay detaylarını netleştiririz.</p></div>
+      <div class="step"><div class="n">3</div><h3>Baskı ve teslimat</h3><p>Onayınızdan sonra üretilir, kargoyla gönderilir ya da atölyemizden teslim alınır.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SİPARİŞ OLUŞTURMA -->
+<section id="siparis">
+  <div class="wrap">
+    <h2>Siparişinizi oluşturun</h2>
+    <p class="lead">Ödeme veya sepet yok. Formu doldurun, siparişiniz bize ulaşsın ve sizi arayalım.</p>
+    <div class="order">
+      <form id="of" novalidate>
+        <fieldset>
+          <legend>1. Ne bastırmak istiyorsunuz?</legend>
+          <label>Ürün
+            <select id="urun" name="urun" required><option>Kıyafet baskısı</option><option>Kartvizit</option></select>
+          </label>
+          <label>Ürün türü<select id="detay" name="detay"></select></label>
+          <div class="row">
+            <label>Adet<input type="number" min="1" id="adet" name="adet" placeholder="Örn. 500" required></label>
+            <label>Ölçü / baskı alanı<input id="olcu" name="olcu" placeholder="Örn. 85x55 mm"></label>
+          </div>
+          <label id="bedenwrap" hidden>Beden dağılımı<input id="beden" name="beden" placeholder="Örn. 10 S, 20 M, 15 L, 5 XL"></label>
+          <label>Kâğıt, kumaş, renk ve diğer notlar<textarea id="not" name="not" placeholder="Örn. beyaz tişört, göğüs ortası baskı / 350 gr mat selefon"></textarea></label>
+        </fieldset>
+        <fieldset>
+          <legend>2. Tasarım durumu ve teslimat</legend>
+          <label>Tasarım
+            <select id="tasarim" name="tasarim"><option>Dosyam hazır (PDF, AI, PSD, CDR)</option><option>Dosya kontrolü istiyorum</option><option>Tasarım desteği istiyorum</option></select>
+          </label>
+          <label>Teslimat
+            <select id="teslim" name="teslim"><option>Kargo ile adresime</option><option>Atölyeden teslim alacağım</option></select>
+          </label>
+        </fieldset>
+        <fieldset>
+          <legend>3. İletişim bilgileriniz</legend>
+          <div class="row">
+            <label>Ad soyad<input id="ad" name="ad" autocomplete="name" required></label>
+            <label>Telefon<input id="tel" name="tel" type="tel" autocomplete="tel" placeholder="05xx xxx xx xx" required></label>
+          </div>
+          <div class="row">
+            <label>E-posta<input id="mail" name="mail" type="email" autocomplete="email"></label>
+            <label>Size nasıl dönelim?
+              <select id="tercih" name="tercih"><option>Telefonla arayın</option><option>E-posta ile yazın</option><option>WhatsApp ile yazın</option></select>
+            </label>
+          </div>
+        </fieldset>
+        <p class="err" id="err" role="alert"></p>
+        <button class="btn" type="submit">Siparişi oluştur</button>
+      </form>
+
+      <aside class="summary" aria-live="polite">
+        <h3>Sipariş özeti</h3>
+        <dl id="sum"></dl>
+        <div class="done" id="done" hidden>
+          <p><strong>Siparişiniz hazır.</strong> Referans no: <b id="ref"></b></p>
+          <p>Aşağıdaki seçeneklerden biriyle bize gönderin; e-posta uygulamanız hazır bir mesajla açılacak.</p>
+          <a class="btn" id="mailbtn" href="#">E-posta ile gönder</a>
+          <a class="btn ghost" id="wabtn" href="#" target="_blank" rel="noopener">WhatsApp ile gönder</a>
+          <a class="btn ghost" id="telbtn" href="tel:+900000000000">Telefonla ara</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="sss" class="faq">
+  <div class="wrap">
+    <h2>Sık sorulan sorular</h2>
+    <details><summary>Fiyatı nasıl öğrenirim?</summary><p>Siparişinizi oluşturduktan sonra ürün, adet ve ölçüye göre fiyat ve termin bilgisini telefon veya e-postayla iletiriz.</p></details>
+    <details><summary>Tasarımım yoksa ne yapmalıyım?</summary><p>Siparişte "Tasarım desteği istiyorum" seçeneğini işaretleyin. Ekibimiz logo ve metinlerinizle size bir taslak hazırlar.</p></details>
+    <details><summary>Dosyamı nasıl göndereceğim?</summary><p>Sipariş e-postası açıldığında dosyanızı ekleyebilirsiniz. WhatsApp ile gönderirseniz dosyayı aynı sohbetten paylaşabilirsiniz.</p></details>
+    <details><summary>Kıyafet baskısında hangi ürünlere baskı yapılır?</summary><p>Tişört, sweatshirt, polo yaka, şapka, iş kıyafeti ve önlük. Kumaşa ve adede göre en uygun baskı yöntemini sizinle birlikte belirleriz.</p></details>
+  </div>
+</section>
+
+<footer id="iletisim">
+  <div class="wrap foot">
+    <div><div class="logo"><span class="dots"><i></i><i></i><i></i></span>Pravento</div><p>Kişiye özel kıyafet baskısı ve kartvizit.</p></div>
+    <div><strong>İletişim</strong><p>Telefon: 0 (000) 000 00 00<br>E-posta: info@pravento.com<br>Adres: Şirket adresinizi yazın<br>Hafta içi 08:30 - 17:30</p></div>
+    <div><strong>Bağlantılar</strong><p><a href="#kiyafet">Kıyafet baskısı</a><br><a href="#kartvizit">Kartvizit</a><br><a href="#siparis">Sipariş oluştur</a><br><a href="#sss">SSS</a></p></div>
+  </div>
+  <div class="wrap copy">© <span id="yr"></span> Pravento. Tüm hakları saklıdır.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
